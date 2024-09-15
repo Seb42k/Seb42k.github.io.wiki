@@ -1,0 +1,1 @@
+Welcome to the Seb42k.github.io wiki!
